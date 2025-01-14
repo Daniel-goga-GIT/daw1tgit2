@@ -1,0 +1,29 @@
+    1  cd /t
+    2  ls
+    3  mkdir GitHub
+    4  ls
+    5  cd GitHub/
+    6  ls
+    7  mkdir Daw1Git2
+    8  l
+    9  ls
+   10  cd Daw1Git2/
+   11  git init
+   12  cd ..
+   13  ls
+   14  cd daw1tgit2/
+   15  git init
+   16  git status
+   17  git config --global user.name gogagogag
+   18  git config --global user.email danielgongar8@gmail.com
+   19  git config --list
+   20  git remote add origin https://github.com/gogagogag/daw1tgit2.git
+   21  cd t
+   22  ls
+   23  cd \t
+   24  cd /t
+   25  ls
+   26  cd GitHub/
+   27  ls
+   28  cd daw1tgit2/
+   29  history > fhist_140125.txt
