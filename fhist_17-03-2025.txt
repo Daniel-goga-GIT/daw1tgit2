@@ -1,0 +1,88 @@
+    1  cd /t
+    2  ls
+    3  mkdir GitHub
+    4  ls
+    5  cd GitHub/
+    6  ls
+    7  mkdir Daw1Git2
+    8  l
+    9  ls
+   10  cd Daw1Git2/
+   11  git init
+   12  cd ..
+   13  ls
+   14  cd daw1tgit2/
+   15  git init
+   16  git status
+   17  git config --global user.name gogagogag
+   18  git config --global user.email danielgongar8@gmail.com
+   19  git config --list
+   20  git remote add origin https://github.com/gogagogag/daw1tgit2.git
+   21  cd t
+   22  ls
+   23  cd \t
+   24  cd /t
+   25  ls
+   26  cd GitHub/
+   27  ls
+   28  cd daw1tgit2/
+   29  history > fhist_140125.txt
+   30  ls
+   31  cat primerospasos.txt 
+   32  git add -a
+   33  git add -A
+   34  git commit -m "Mi primera versión"
+   35  git config --list
+   36  echo "# daw1tgit2" >> README.md
+   37  git init
+   38  git add README.md
+   39  git commit -m "first commit"
+   40  git branch -M main
+   41  git remote add origin https://github.com/gogagogag/daw1tgit2.git
+   42  git push -u origin main
+   43  ls
+   44  cat README.md 
+   45  ls -l
+   46  cdls
+   47  ls
+   48  cd t
+   49  cd /t
+   50  ls
+   51  cd GitHub/
+   52  cd daw1tgit2/
+   53  ls
+   54  git pull origin master
+   55  git 
+   56  git pull origin main
+   57  git pull origin main
+   58  cd ..
+   59  ls
+   60  cd clones/
+   61  git clone https://github.com/gogagogag/daw1tgit2.git
+   62  cd daw1tgi2
+   63  ls
+   64  cd daw1tgit2/
+   65  cd ..
+   66  cd ..
+   67  ls
+   68  ls
+   69  cd daw1tgit2/
+   70  ls
+   71  git fetch origin main 
+   72  git diff origin main
+   73  git config --list
+   74  ls -l 
+   75  git merge origin main
+   76  ls
+   77  hit merge
+   78  git merge
+   79  git merge
+   80  /t
+   81  cd t/GitHub/daw1tgit2
+   82  cd /t/GitHub/daw1tgit2
+   83  ñs -l
+   84  ls -l
+   85  gitstatus
+   86  git status
+   87  history
+   88  history > fhist_17-03-2025.txt
